@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "astro": "7.4.14",
+    "astro": "7.5.0",
     "typescript": "6.0.3"
   },
   "dependencies": {
