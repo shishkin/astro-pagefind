@@ -39,7 +39,7 @@
     "@astrojs/check": "0.9.12",
     "@astrojs/markdown-remark": "7.4.0",
     "@types/node": "26.6.12",
-    "astro": "7.5.0",
+    "astro": "7.5.2",
     "semantic-release": "25.0.9",
     "typescript": "6.0.3"
   },
